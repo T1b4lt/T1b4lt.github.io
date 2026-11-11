@@ -1,5 +1,5 @@
 ---
-idx: 7
+idx: 8
 title: "Debt, Power and People: The Three Bottlenecks of the AI Boom"
 author: "Guillermo Segovia"
 pubDate: "November 6th, 2026"

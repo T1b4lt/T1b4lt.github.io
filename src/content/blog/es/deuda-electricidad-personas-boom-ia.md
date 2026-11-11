@@ -1,5 +1,5 @@
 ---
-idx: 7
+idx: 8
 title: "Deuda, electricidad y personas: los tres cuellos de botella del boom de la IA"
 author: "Guillermo Segovia"
 pubDate: "6 de noviembre de 2026"

@@ -1,5 +1,5 @@
 ---
-idx: 8
+idx: 7
 title: "All Models See the Same World: The Platonic Representation Hypothesis Becomes a Theorem"
 author: "Guillermo Segovia"
 pubDate: "November 3rd, 2026"

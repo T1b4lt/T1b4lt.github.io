@@ -1,5 +1,5 @@
 ---
-idx: 8
+idx: 7
 title: "Todos los modelos miran el mismo mundo: la Hipótesis Platónica pasa de intuición a teorema"
 author: "Guillermo Segovia"
 pubDate: "3 de noviembre de 2026"
